@@ -1,0 +1,24 @@
+{
+  "id": "PRD-20260113-154039-001",
+  "type": "New Project",
+  "title": "Foundation & Database Setup",
+  "description": "Set up the project infrastructure, SvelteKit frontend, Node.js/TypeScript backend, PostgreSQL database on Railway, and Tailwind CSS configuration. This is the foundational PRD that establishes the entire development environment and database architecture.",
+  "acceptanceCriteria": [
+    "Project initialized with SvelteKit + Node.js/TypeScript + Tailwind CSS",
+    "PostgreSQL database deployed on Railway with Railway CLI",
+    "Database schema designed for storing recipes (title, URL, ingredients, steps, metadata)",
+    "API endpoints structure defined for recipe CRUD operations"
+  ],
+  "priority": 1,
+  "dependencies": null,
+  "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL (deployed via Railway CLI), Styling: Tailwind CSS",
+  "constraints": null,
+  "notes": null,
+  "passes": false,
+  "interviewId": "INT-20260113-154039",
+  "createdAt": "2026-01-13T15:40:39Z",
+  "status": "TODO",
+  "parentId": null,
+  "isPartOfPlan": true,
+  "planTotalCount": 6
+}

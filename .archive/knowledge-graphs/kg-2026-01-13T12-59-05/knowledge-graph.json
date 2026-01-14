@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "generatedAt": "2026-01-13T12-59-05",
+    "totalMemories": 2,
+    "sectors": {
+      "procedural": 1,
+      "reflective": 1
+    }
+  },
+  "nodes": [
+    {
+      "id": "12dc3557-422d-49c9-95af-c0d83510e328",
+      "content": "Fixed NoSuchKey error when opening files from file tab in work items. 3) Added refreshPresignedUrl() function to minioService.ts:571-592 to allow generating fresh presigned URLs when needed.",
+      "sector": "procedural",
+      "salience": 0.999992012049493,
+      "tags": [],
+      "timestamp": 1768309052293
+    },
+    {
+      "id": "38d243a8-5a41-4cb7-9f29-efcc9b7a409f",
+      "content": "Fixed knowledge graph export tool to return proper string response instead of object. Tool located at .opencode/tool/knowledge-graph.ts.",
+      "sector": "reflective",
+      "salience": 0.9999990014598011,
+      "tags": [],
+      "timestamp": 1768309052293
+    }
+  ],
+  "edges": []
+}

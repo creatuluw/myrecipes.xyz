@@ -1,0 +1,25 @@
+{
+  "id": "PRD-20260113-154039-004",
+  "type": "New Project",
+  "title": "Cooking Mode - Core UI",
+  "description": "Build the primary cooking interface with step navigation, persistent ingredient list, and clean layout. This PRD creates the main cooking experience where users follow recipes step-by-step.",
+  "acceptanceCriteria": [
+    "Simple UI with step indicator showing what to do at each stage",
+    "Step-by-step cooking instructions view (very important)",
+    "Navigate between steps using arrow keys",
+    "Ingredients list shown on the left side",
+    "Ingredients list always visible during cooking"
+  ],
+  "priority": 1,
+  "dependencies": ["PRD-20260113-154039-003"],
+  "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL, Styling: Tailwind CSS",
+  "constraints": null,
+  "notes": null,
+  "passes": false,
+  "interviewId": "INT-20260113-154039",
+  "createdAt": "2026-01-13T15:40:39Z",
+  "status": "TODO",
+  "parentId": null,
+  "isPartOfPlan": true,
+  "planTotalCount": 6
+}

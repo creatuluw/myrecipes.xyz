@@ -1,0 +1,22 @@
+{
+  "id": "PRD-20260113-154039-003",
+  "type": "New Project",
+  "title": "Recipe Discovery & Viewing",
+  "description": "Implement search functionality and recipe detail view so users can find and read recipes. This PRD enables users to discover recipes in their collection and view complete recipe information.",
+  "acceptanceCriteria": [
+    "User can search for recipes",
+    "User can view a recipe with all important details"
+  ],
+  "priority": 1,
+  "dependencies": ["PRD-20260113-154039-002"],
+  "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL, Styling: Tailwind CSS",
+  "constraints": null,
+  "notes": null,
+  "passes": false,
+  "interviewId": "INT-20260113-154039",
+  "createdAt": "2026-01-13T15:40:39Z",
+  "status": "TODO",
+  "parentId": null,
+  "isPartOfPlan": true,
+  "planTotalCount": 6
+}

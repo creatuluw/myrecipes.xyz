@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angler's Haven - Premium Fishing Adventures</title>
+  <meta name="description" content="Experience world-class fishing adventures with expert guides, premium equipment, and unforgettable catches.">
+
+  <style>
+    /* Reset & Base Styles */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      color: #18181b;
+      background: #fafafa;
+    }
+
+    /* Typography */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap');
+
+    .font-inter-tight {
+      font-family: 'Inter Tight', system-ui, sans-serif;
+    }
+
+    .text-xs { font-size: 0.75rem; line-height: 1rem; }
+    .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+    .text-base { font-size: 1rem; line-height: 1.5rem; }
+    .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+    .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+    .text-2xl { font-size: 1.5rem; line-height: 2rem; }
+    .text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+    .text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+    .text-5xl { font-size: 3rem; line-height: 1; }
+
+    .font-medium { font-weight: 500; }
+    .font-semibold { font-weight: 600; }
+    .font-bold { font-weight: 700; }
+
+    /* Colors - Zinc Palette */
+    .text-zinc-900 { color: #18181b; }
+    .text-zinc-800 { color: #27272a; }
+    .text-zinc-600 { color: #52525b; }
+    .text-zinc-500 { color: #71717a; }
+    .text-zinc-400 { color: #a1a1aa; }
+    .text-zinc-100 { color: #f4f4f5; }
+    .text-white { color: #ffffff; }
+
+    .bg-zinc-50 { background-color: #fafafa; }
+    .bg-zinc-100 { background-color: #f4f4f5; }
+    .bg-zinc-200 { background-color: #e4e4e7; }
+    .bg-zinc-900 { background-color: #18181b; }
+    .bg-white { background-color: #ffffff; }
+
+    .border-zinc-200 { border-color: #e4e4e7; }
+    .border-zinc-300 { border-color: #d4d4d8; }
+    .border-zinc-400 { border-color: #a1a1aa; }
+    .border-zinc-500 { border-color: #71717a; }
+
+    /* Spacing */
+    .p-1 { padding: 0.25rem; }
+    .p-2 { padding: 0.5rem; }
+    .p-3 { padding: 0.75rem; }
+    .p-4 { padding: 1rem; }
+    .p-6 { padding: 1.5rem; }
+    .p-8 { padding: 2rem; }
+    .p-12 { padding: 3rem; }
+    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+    .py-12 { padding-top: 3rem; padding-bottom: 3rem; }
+    .py-20 { padding-top: 5rem; padding-bottom: 5rem; }
+    .mb-2 { margin-bottom: 0.5rem; }
+    .mb-4 { margin-bottom: 1rem; }
+    .mb-8 { margin-bottom: 2rem; }
+    .mb-12 { margin-bottom: 3rem; }
+    .mt-5 { margin-top: 1.25rem; }
+    .mt-8 { margin-top: 2rem; }
+    .mr-4 { margin-right: 1rem; }
+
+    /* Layout */
+    .flex { display: flex; }
+    .flex-col { flex-direction: column; }
+    .items-center { align-items: center; }
+    .items-start { align-items: flex-start; }
+    .justify-between { justify-content: space-between; }
+    .justify-center { justify-content: center; }
+    .gap-4 { gap: 1rem; }
+    .gap-8 { gap: 2rem; }
+    .gap-12 { gap: 3rem; }
+
+    .grid { display: grid; }
+    .grid-cols-1 { grid-template-columns: repeat(1, 1fr); }
+    .sm\:grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+    .md\:grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+    .md\:grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .md\:grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+
+    .container { width: 100%; max-width: 72rem; margin-left: auto; margin-right: auto; }
+    .max-w-3xl { max-width: 48rem; }
+    .max-w-6xl { max-width: 72rem; }
+    .mx-auto { margin-left: auto; margin-right: auto; }
+
+    /* Sizing */
+    .w-full { width: 100%; }
+    .h-8 { height: 2rem; }
+    .h-12 { height: 3rem; }
+    .h-14 { height: 3.5rem; }
+    .w-8 { width: 2rem; }
+    .w-12 { width: 3rem; }
+    .w-96 { width: 24rem; }
+    .max-w-\[25rem\] { max-width: 25rem; }
+    .shrink-0 { flex-shrink: 0; }
+    .grow { flex-grow: 1; }
+
+    /* Borders & Shadows */
+    .border { border-width: 1px; }
+    .border-t { border-top-width: 1px; }
+    .rounded-sm { border-radius: 0.125rem; }
+    .rounded-lg { border-radius: 0.5rem; }
+    .rounded-full { border-radius: 9999px; }
+
+    .shadow-xs { box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); }
+    .shadow-sm { box-shadow: 0 1px 2px 0 rgb(9 9 11 / 0.05), 0 1px 3px 0 rgb(9 9 11 / 0.1); }
+    .shadow-2xl { box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25); }
+
+    /* Position */
+    .relative { position: relative; }
+    .absolute { position: absolute; }
+    .top-2 { top: 0.5rem; }
+    .top-6 { top: 1.5rem; }
+    .-top-12 { top: -3rem; }
+    .-left-16 { left: -4rem; }
+    .right-0 { right: 0; }
+    .z-10 { z-index: 10; }
+    .z-30 { z-index: 30; }
+
+    /* Display */
+    .block { display: block; }
+    .hidden { display: none; }
+    .text-center { text-align: center; }
+    .md\:text-left { text-align: left; }
+    .md\:px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .md\:after\:block::after { display: block; }
+
+    /* States */
+    .hover\:text-zinc-900:hover { color: #18181b; }
+    .hover\:bg-zinc-800:hover { background-color: #27272a; }
+    .hover\:border-zinc-400:hover { border-color: #a1a1aa; }
+    .hover\:shadow-md:hover { box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); }
+    .focus\:outline-none:focus { outline: none; }
+    .focus\:ring-2:focus { box-shadow: 0 0 0 2px #a1a1aa; }
+    .focus\:ring-offset-2:focus { box-shadow: 0 0 0 2px #a1a1aa, 0 0 0 4px white; }
+    .cursor-pointer { cursor: pointer; }
+    .disabled\:cursor-not-allowed:disabled { cursor: not-allowed; }
+
+    /* Transitions */
+    .transition { transition: all 0.2s ease-in-out; }
+
+    /* Form Elements */
+    .form-input {
+      width: 100%;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+      border: 1px solid #e4e4e7;
+      border-radius: 0.5rem;
+      background-color: white;
+      color: #18181b;
+    }
+    .form-input:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px #a1a1aa;
+    }
+    .form-input::placeholder {
+      color: #a1a1aa;
+    }
+
+    .form-textarea {
+      width: 100%;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+      border: 1px solid #e4e4e7;
+      border-radius: 0.5rem;
+      background-color: white;
+      color: #18181b;
+      resize: vertical;
+    }
+    .form-textarea:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px #a1a1aa;
+    }
+    .form-textarea::placeholder {
+      color: #a1a1aa;
+    }
+
+    /* Button Styles */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.5rem 1rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      line-height: 1.25rem;
+      border-radius: 0.5rem;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background-color: #18181b;
+      color: white;
+      box-shadow: 0 1px 2px 0 rgb(9 9 11 / 0.05), 0 1px 3px 0 rgb(9 9 11 / 0.1);
+    }
+    .btn-primary:hover {
+      background-color: #27272a;
+    }
+    .btn-primary:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px #a1a1aa, 0 0 0 4px white;
+    }
+
+    .btn-secondary {
+      background-color: white;
+      color: #52525b;
+      box-shadow: 0 1px 2px 0 rgb(9 9 11 / 0.05), 0 1px 3px 0 rgb(9 9 11 / 0.1);
+    }
+    .btn-secondary:hover {
+      color: #18181b;
+    }
+    .btn-secondary:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px #a1a1aa, 0 0 0 4px white;
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    /* Special Effects */
+    .gradient-border {
+      background: linear-gradient(white, white) padding-box,
+                  linear-gradient(120deg, #d4d4d8, #f4f4f5, #d4d4d8) border-box;
+      border: 1px solid transparent;
+    }
+
+    .glow-effect {
+      position: relative;
+    }
+    .glow-effect::before {
+      content: '';
+      position: absolute;
+      top: -3rem;
+      left: -4rem;
+      width: 24rem;
+      height: 24rem;
+      background-color: #18181b;
+      opacity: 0.15;
+      border-radius: 9999px;
+      blur: 64px;
+      filter: blur(3rem);
+      z-index: -10;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Divider */
+    .stats-divider {
+      position: relative;
+    }
+    .stats-divider::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 1px;
+      height: 2rem;
+      border-left: 1px dashed #d4d4d8;
+    }
+    .stats-divider:last-child::after {
+      display: none;
+    }
+    .after\:hidden::after {
+      display: none;
+    }
+
+    /* Responsive */
+    @media (min-width: 640px) {
+      .sm\:space-y-0 > * + * { margin-top: 0; }
+      .sm\:space-x-4 > * + * { margin-left: 1rem; }
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 768px) {
+      .md\:grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+      .md\:grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+      .md\:grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+      .md\:px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+      .md\:py-20 { padding-top: 5rem; padding-bottom: 5rem; }
+      .md\:text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+      .md\:text-5xl { font-size: 3rem; line-height: 1; }
+      .md\:text-left { text-align: left; }
+      .md\:after\:block::after { display: block; }
+      .after\:hidden::after { display: none; }
+      .top-2 { top: 0.5rem; }
+      .top-6 { top: 1.5rem; }
+    }
+
+    @media (max-width: 767px) {
+      .after\:hidden::after {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="absolute top-2 md:top-6 w-full z-30" role="banner">
+    <div class="px-4 sm:px-6">
+      <div class="container">
+        <div class="flex items-center justify-between h-14 gradient-border rounded-lg px-3">
+          <!-- Logo -->
+          <div class="shrink-0 mr-4">
+            <a href="#" class="block bg-white w-8 h-8 rounded-sm shadow-xs" aria-label="Angler's Haven Home">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-zinc-900">
+                <path d="M16 4L4 12V28H12V20H20V28H28V12L16 4Z" fill="currentColor"/>
+                <circle cx="16" cy="14" r="3" fill="white"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Navigation -->
+          <nav class="flex grow" role="navigation" aria-label="Main navigation">
+            <ul class="flex items-center space-x-6">
+              <li>
+                <a href="#about" class="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition">About</a>
+              </li>
+              <li>
+                <a href="#services" class="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition">Services</a>
+              </li>
+              <li>
+                <a href="#gallery" class="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition">Gallery</a>
+              </li>
+              <li>
+                <a href="#testimonials" class="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition">Testimonials</a>
+              </li>
+              <li>
+                <a href="#contact" class="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- CTA Button -->
+          <div class="ml-4">
+            <a href="#contact" class="btn btn-primary text-sm">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main role="main">
+    <section class="py-12 md:py-20">
+      <div class="container px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto text-center">
+          <h1 class="font-inter-tight text-4xl md:text-5xl font-bold text-zinc-900 mb-4">
+            Experience World-Class
+            <br>
+            <span class="bg-clip-text text-transparent bg-gradient-to-r from-zinc-500 via-zinc-900 to-zinc-900">
+              Fishing Adventures
+            </span>
+          </h1>
+          <p class="text-lg text-zinc-500 mb-8">
+            Join expert guides on unforgettable fishing expeditions. From serene lakes to thrilling deep-sea adventures, we provide everything you need for the perfect catch.
+          </p>
+          <div class="space-y-4 sm:space-y-0 sm:space-x-4">
+            <a href="#contact" class="btn btn-primary shadow-sm">
+              Start Your Adventure
+            </a>
+            <a href="#services" class="btn btn-secondary shadow-sm">
+              Explore Services
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 md:py-20 bg-zinc-50">
+      <div class="container px-4 sm:px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+          <div class="relative text-center md:px-5 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-8 after:border-l after:border-zinc-300 after:border-dashed last:after:hidden">
+            <div class="font-inter-tight font-bold text-4xl md:text-5xl text-zinc-900 mb-2 tabular-nums">
+              15+
+            </div>
+            <div class="text-sm text-zinc-500">Years Experience</div>
+          </div>
+          <div class="relative text-center md:px-5 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-8 after:border-l after:border-zinc-300 after:border-dashed last:after:hidden">
+            <div class="font-inter-tight font-bold text-4xl md:text-5xl text-zinc-900 mb-2 tabular-nums">
+              5000+
+            </div>
+            <div class="text-sm text-zinc-500">Happy Anglers</div>
+          </div>
+          <div class="relative text-center md:px-5 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-8 after:border-l after:border-zinc-300 after:border-dashed last:after:hidden">
+            <div class="font-inter-tight font-bold text-4xl md:text-5xl text-zinc-900 mb-2 tabular-nums">
+              200+
+            </div>
+            <div class="text-sm text-zinc-500">Fishing Locations</div>
+          </div>
+          <div class="relative text-center md:px-5 after:hidden md:after:block after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-px after:h-8 after:border-l after:border-zinc-300 after:border-dashed last:after:hidden">
+            <div class="font-inter-tight font-bold text-4xl md:text-5xl text-zinc-900 mb-2 tabular-nums">
+              98%
+            </div>
+            <div class="text-sm text-zinc-500">Satisfaction Rate</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-12 md:py-20">
+      <div class="container px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <h2 class="font-inter-tight text-3xl md:text-4xl font-bold text-zinc-900 mb-4">
+            About Angler's Haven
+          </h2>
+          <p class="text-lg text-zinc-500">
+            For over 15 years, we've been crafting unforgettable fishing experiences for enthusiasts of all skill levels. Our passion for the sport and dedication to excellence has made us the trusted choice for fishing adventures worldwide.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div class="bg-zinc-100 border border-zinc-200 rounded-lg shadow-sm p-6">
+            <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Expert Guides</h3>
+            <p class="text-sm text-zinc-500">
+              Our team consists of certified professionals with decades of combined experience. They know the best spots, techniques, and seasonal patterns to ensure your success.
+            </p>
+          </div>
+          <div class="bg-zinc-100 border border-zinc-200 rounded-lg shadow-sm p-6">
+            <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Premium Equipment</h3>
+            <p class="text-sm text-zinc-500">
+              We provide top-of-the-line fishing gear, including rods, reels, bait, and safety equipment. Everything you need is included in your adventure package.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-12 md:py-20 bg-zinc-50">
+      <div class="container px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <h2 class="font-inter-tight text-3xl md:text-4xl font-bold text-zinc-900 mb-4">
+            Our Fishing Services
+          </h2>
+          <p class="text-lg text-zinc-500">
+            Choose from our range of carefully curated fishing experiences designed to match your skill level and adventure preferences.
+          </p>
+        </div>
+        <div class="grid gap-12 sm:grid-cols-2 md:grid-cols-3">
+          <div class="flex items-start gap-4">
+            <div class="flex items-center justify-center bg-zinc-900 text-white w-12 h-12 rounded-sm shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Lake Fishing</h3>
+              <p class="text-sm text-zinc-500">
+                Peaceful lake adventures perfect for beginners and families. Catch bass, trout, and panfish in pristine waters.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="flex items-center justify-center bg-zinc-900 text-white w-12 h-12 rounded-sm shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Deep Sea Fishing</h3>
+              <p class="text-sm text-zinc-500">
+                Thrilling offshore expeditions targeting marlin, tuna, and swordfish. Experience the ultimate adrenaline rush.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="flex items-center justify-center bg-zinc-900 text-white w-12 h-12 rounded-sm shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Fly Fishing</h3>
+              <p class="text-sm text-zinc-500">
+                Master the art of fly fishing in crystal-clear streams. Perfect for intermediate anglers seeking refined techniques.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="flex items-center justify-center bg-zinc-900 text-white w-12 h-12 rounded-sm shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Full Day Trips</h3>
+              <p class="text-sm text-zinc-500">
+                Comprehensive all-day adventures with multiple fishing spots, meals included, and expert guidance throughout.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="flex items-center justify-center bg-zinc-900 text-white w-12 h-12 rounded-sm shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Group Adventures</h3>
+              <p class="text-sm text-zinc-500">
+                Private charters for corporate events, family reunions, and friend groups. Custom packages available.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="flex items-center justify-center bg-zinc-900 text-white w-12 h-12 rounded-sm shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Tournament Prep</h3>
+              <p class="text-sm text-zinc-500">
+                Professional training and preparation for fishing competitions. Learn strategies from tournament veterans.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-12 md:py-20">
+      <div class="container px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <h2 class="font-inter-tight text-3xl md:text-4xl font-bold text-zinc-900 mb-4">
+            Featured Catches
+          </h2>
+          <p class="text-lg text-zinc-500">
+            A glimpse of the incredible catches our anglers have experienced. Every trip brings new stories and unforgettable moments.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+          <div class="bg-zinc-100 border border-zinc-200 rounded-lg p-6 hover:border-zinc-400 hover:shadow-md transition cursor-pointer">
+            <div class="bg-zinc-200 h-48 rounded-sm mb-4 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Magnificent Marlin</h3>
+            <p class="text-sm text-zinc-500">A 250lb blue marlin caught during our deep-sea expedition. The fight lasted 2 hours!</p>
+          </div>
+          <div class="bg-zinc-100 border border-zinc-200 rounded-lg p-6 hover:border-zinc-400 hover:shadow-md transition cursor-pointer">
+            <div class="bg-zinc-200 h-48 rounded-sm mb-4 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Golden Trout</h3>
+            <p class="text-sm text-zinc-500">A stunning 5lb golden trout caught in our mountain stream fly fishing adventure.</p>
+          </div>
+          <div class="bg-zinc-100 border border-zinc-200 rounded-lg p-6 hover:border-zinc-400 hover:shadow-md transition cursor-pointer">
+            <div class="bg-zinc-200 h-48 rounded-sm mb-4 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="font-inter-tight font-semibold text-zinc-900 mb-2">Largemouth Bass</h3>
+            <p class="text-sm text-zinc-500">An impressive 8lb largemouth bass from our pristine lake fishing experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-12 md:py-20 bg-zinc-50">
+      <div class="container px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <h2 class="font-inter-tight text-3xl md:text-4xl font-bold text-zinc-900 mb-4">
+            What Our Anglers Say
+          </h2>
+          <p class="text-lg text-zinc-500">
+            Don't just take our word for it. Here's what our satisfied customers have to say about their fishing adventures.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div class="bg-zinc-100 border border-zinc-200 rounded-lg shadow-sm p-6">
+            <div class="flex items-start gap-4 mb-4">
+              <div class="flex items-center justify-center bg-zinc-900 text-white w-12 h-12 rounded-sm shrink-0 font-bold">
+                JM
+              </div>
+              <div>
+                <h3 class="font-inter-tight font-semibold text-zinc-900">James Mitchell</h3>
+                <p class="text-sm text-zinc-500">Deep Sea Fishing Adventure</p>
+              </div>
+            </div>
+            <p class="text-sm text-zinc-500">
+              "An absolutely incredible experience! The guide knew exactly where to find the big ones. Caught my first marlin and it was unforgettable. Professional, safe, and thrilling from start to finish."
+            </p>
+          </div>
+          <div class="bg-zinc-100 border border-zinc-200 rounded-lg shadow-sm p-6">
+            <div class="flex items-start gap-4 mb-4">
+              <div class="flex items-center justify-center bg-zinc-900 text-white w-12 h-12 rounded-sm shrink-0 font-bold">
+                SL
+              </div>
+              <div>
+                <h3 class="font-inter-tight font-semibold text-zinc-900">Sarah Lewis</h3>
+                <p class="text-sm text-zinc-500">Family Lake Fishing Trip</p>
+              </div>
+            </div>
+            <p class="text-sm text-zinc-500">
+              "Perfect family outing! Our kids had a blast and learned so much. The guides were patient, knowledgeable, and made sure everyone had a great time. We'll definitely be back!"
+            </p>
+          </div>
+          <div class="bg-zinc-100 border border-zinc-200 rounded-lg shadow-sm p-6">
+            <div class="flex items-start gap-4 mb-4">
+              <div class="flex items-center justify-center bg-zinc-900 text-white w-12 h-12 rounded-sm shrink-0 font-bold">
+                RK
+              </div>
+              <div>
+                <h3 class="font-inter-tight font-semibold text-zinc-900">Robert Kim</h3>
+                <p class="text-sm text-zinc-500">Fly Fishing Masterclass</p>
+              </div>
+            </div>
+            <p class="text-sm text-zinc-500">
+              "I've been fly fishing for 20 years, but I learned more in one day with these experts than I did in a decade of self-teaching. The stream was pristine, and the instruction was top-notch."
+            </p>
+          </div>
+          <div class="bg-zinc-100 border border-zinc-200 rounded-lg shadow-sm p-6">
+            <div class="flex items-start gap-4 mb-4">
+              <div class="flex items-center justify-center bg-zinc-900 text-white w-12 h-12 rounded-sm shrink-0 font-bold">
+                MP
+              </div>
+              <div>
+                <h3 class="font-inter-tight font-semibold text-zinc-900">Maria Perez</h3>
+                <p class="text-sm text-zinc-500">Corporate Group Adventure</p>
+              </div>
+            </div>
+            <p class="text-sm text-zinc-500">
+              "Our team building event was a massive success! The group charter was well-organized, fun, and brought everyone closer together. Best corporate activity we've ever done."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12 md:py-20">
+      <div class="container px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <h2 class="font-inter-tight text-3xl md:text-4xl font-bold text-zinc-900 mb-4">
+            Book Your Adventure
+          </h2>
+          <p class="text-lg text-zinc-500">
+            Ready to cast your line? Fill out the form below and we'll get back to you within 24 hours to plan your perfect fishing adventure.
+          </p>
+        </div>
+        <div class="glow-effect">
+          <div class="max-w-[25rem] mx-auto p-6 rounded-lg shadow-2xl bg-gradient-to-b from-zinc-100 to-zinc-50 relative">
+            <form>
+              <div class="space-y-4">
+                <div>
+                  <label class="text-sm text-zinc-800 font-medium mb-2 block" for="name">
+                    Full Name
+                  </label>
+                  <input id="name" class="form-input text-sm" type="text" placeholder="John Doe" required aria-required="true" />
+                </div>
+                <div>
+                  <label class="text-sm text-zinc-800 font-medium mb-2 block" for="email">
+                    Email Address
+                  </label>
+                  <input id="email" class="form-input text-sm" type="email" placeholder="john@example.com" required aria-required="true" />
+                </div>
+                <div>
+                  <label class="text-sm text-zinc-800 font-medium mb-2 block" for="phone">
+                    Phone Number
+                  </label>
+                  <input id="phone" class="form-input text-sm" type="tel" placeholder="(555) 123-4567" />
+                </div>
+                <div>
+                  <label class="text-sm text-zinc-800 font-medium mb-2 block" for="service">
+                    Interested Service
+                  </label>
+                  <select id="service" class="form-input text-sm">
+                    <option value="">Select a service</option>
+                    <option value="lake">Lake Fishing</option>
+                    <option value="deep-sea">Deep Sea Fishing</option>
+                    <option value="fly">Fly Fishing</option>
+                    <option value="full-day">Full Day Trip</option>
+                    <option value="group">Group Adventure</option>
+                    <option value="tournament">Tournament Preparation</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="text-sm text-zinc-800 font-medium mb-2 block" for="message">
+                    Additional Details
+                  </label>
+                  <textarea id="message" class="form-textarea text-sm" rows="4" placeholder="Tell us about your fishing experience, preferred dates, or any special requests..."></textarea>
+                </div>
+              </div>
+              <div class="mt-5">
+                <button type="submit" class="btn btn-primary btn-full shadow-sm">
+                  Submit Inquiry
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-12 bg-zinc-900" role="contentinfo">
+    <div class="container px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+        <!-- Brand -->
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div class="bg-white w-8 h-8 rounded-sm shadow-xs">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-zinc-900">
+                <path d="M16 4L4 12V28H12V20H20V28H28V12L16 4Z" fill="currentColor"/>
+                <circle cx="16" cy="14" r="3" fill="white"/>
+              </svg>
+            </div>
+            <span class="text-white font-semibold">Angler's Haven</span>
+          </div>
+          <p class="text-sm text-zinc-400 mb-4">
+            Creating unforgettable fishing adventures since 2009. Your trusted partner for world-class fishing experiences.
+          </p>
+          <p class="text-sm text-zinc-500">© 2025 Angler's Haven. All rights reserved.</p>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h3 class="text-white font-semibold mb-4">Services</h3>
+          <ul class="space-y-2">
+            <li><a href="#services" class="text-sm text-zinc-400 hover:text-white transition">Lake Fishing</a></li>
+            <li><a href="#services" class="text-sm text-zinc-400 hover:text-white transition">Deep Sea Fishing</a></li>
+            <li><a href="#services" class="text-sm text-zinc-400 hover:text-white transition">Fly Fishing</a></li>
+            <li><a href="#services" class="text-sm text-zinc-400 hover:text-white transition">Group Adventures</a></li>
+          </ul>
+        </div>
+
+        <!-- Company -->
+        <div>
+          <h3 class="text-white font-semibold mb-4">Company</h3>
+          <ul class="space-y-2">
+            <li><a href="#about" class="text-sm text-zinc-400 hover:text-white transition">About Us</a></li>
+            <li><a href="#testimonials" class="text-sm text-zinc-400 hover:text-white transition">Testimonials</a></li>
+            <li><a href="#gallery" class="text-sm text-zinc-400 hover:text-white transition">Gallery</a></li>
+            <li><a href="#contact" class="text-sm text-zinc-400 hover:text-white transition">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h3 class="text-white font-semibold mb-4">Contact</h3>
+          <ul class="space-y-2">
+            <li class="text-sm text-zinc-400">
+              <a href="tel:+15551234567" class="hover:text-white transition">+1 (555) 123-4567</a>
+            </li>
+            <li class="text-sm text-zinc-400">
+              <a href="mailto:info@anglershaven.com" class="hover:text-white transition">info@anglershaven.com</a>
+            </li>
+            <li class="text-sm text-zinc-400 mt-4">
+              123 Fishing Way<br>
+              Harbor Town, FL 33101
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

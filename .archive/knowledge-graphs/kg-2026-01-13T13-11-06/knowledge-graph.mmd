@@ -1,0 +1,33 @@
+graph TD
+    Start[Knowledge Graph - 2026-01-13T13-11-06]
+
+    M0["Fixed NoSuchKey error when ope"]:::procedural
+    M1["User asked how to work with op"]:::procedural
+    M2["User asked for openspec overvi"]:::procedural
+    M3["User asked how to work with op"]:::procedural
+    M4["Successfully fixed knowledge_g"]:::semantic
+    M5["Data persists across sessions,"]:::semantic
+    M6["Fixed knowledge graph export t"]:::reflective
+    M7["Fixed the root cause of NoSuch"]:::procedural
+    M8["User encountered NoSuchKey err"]:::procedural
+    M9["Implemented file proxy pattern"]:::procedural
+    M10["Renamed 'Overzicht' tab to 'St"]:::semantic
+    M11["Added case filter to backlog p"]:::procedural
+    M12["User inquired about ability to"]:::semantic
+    M13["Fixed double URL encoding issu"]:::emotional
+    M14["User's MinIO configuration iss"]:::reflective
+    M15["Fixed double protocol issue in"]:::procedural
+    M16["Changed tab ID from 'overview'"]:::semantic
+    M17["Fixed knowledge graph export t"]:::semantic
+
+
+    classDef episodic fill:#FF6B6B,stroke:#333,color:#fff
+    classDef semantic fill:#4ECDC4,stroke:#333,color:#fff
+    classDef procedural fill:#45B7D1,stroke:#333,color:#fff
+    classDef emotional fill:#FFA07A,stroke:#333,color:#fff
+    classDef reflective fill:#98D8C8,stroke:#333,color:#fff
+
+    class M4,M5,M10,M12,M16,M17 semantic
+    class M0,M1,M2,M3,M7,M8,M9,M11,M15 procedural
+    class M13 emotional
+    class M6,M14 reflective

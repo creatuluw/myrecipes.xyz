@@ -1,0 +1,23 @@
+{
+  "id": "PRD-20260113-154039-002",
+  "type": "New Project",
+  "title": "Recipe Ingestion with DeepSeek AI",
+  "description": "Implement URL input field and use DeepSeek API to extract recipe data, validate it's a food recipe, and store it in the database. This PRD enables users to add recipes to the system by simply pasting URLs.",
+  "acceptanceCriteria": [
+    "User can paste a recipe URL into an input field",
+    "Recipe data is extracted from the URL and stored in database",
+    "App only accepts and stores recipe URLs for cooking food (validates content is food-related)"
+  ],
+  "priority": 1,
+  "dependencies": ["PRD-20260113-154039-001"],
+  "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL, Recipe Parsing & Extraction: DeepSeek API (https://api-docs.deepseek.com/), Styling: Tailwind CSS",
+  "constraints": null,
+  "notes": null,
+  "passes": false,
+  "interviewId": "INT-20260113-154039",
+  "createdAt": "2026-01-13T15:40:39Z",
+  "status": "TODO",
+  "parentId": null,
+  "isPartOfPlan": true,
+  "planTotalCount": 6
+}

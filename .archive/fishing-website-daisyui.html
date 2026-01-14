@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angler's Haven - Premium Fishing Adventures</title>
+  <meta name="description" content="Experience world-class fishing adventures with expert guides, premium equipment, and unforgettable catches.">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar bg-base-100 shadow-md fixed top-0 z-50">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /></svg>
+        </div>
+        <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-ghost text-xl">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-primary">
+          <path d="M16 4L4 12V28H12V20H20V28H28V12L16 4Z" fill="currentColor"/>
+          <circle cx="16" cy="14" r="3" fill="white"/>
+        </svg>
+        Angler's Haven
+      </a>
+    </div>
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="navbar-end">
+      <a href="#contact" class="btn btn-primary">Book Now</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero min-h-screen bg-gradient-to-b from-emerald-50 to-base-200 pt-16">
+    <div class="hero-content text-center">
+      <div class="max-w-3xl">
+        <div class="badge badge-primary badge-outline mb-4">World-Class Fishing Adventures</div>
+        <h1 class="text-5xl font-bold mb-6">
+          Experience the Ultimate
+          <span class="text-primary"> Fishing Adventures</span>
+        </h1>
+        <p class="py-6 text-lg text-base-content/70">
+          Join expert guides on unforgettable fishing expeditions. From serene lakes to thrilling deep-sea adventures, we provide everything you need for the perfect catch.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#contact" class="btn btn-primary btn-lg">Start Your Adventure</a>
+          <a href="#services" class="btn btn-outline btn-lg">Explore Services</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats Section -->
+  <div class="bg-base-200 py-16">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="stat place-items-center">
+          <div class="stat-value text-primary">15+</div>
+          <div class="stat-desc">Years Experience</div>
+        </div>
+        <div class="stat place-items-center">
+          <div class="stat-value text-primary">5000+</div>
+          <div class="stat-desc">Happy Anglers</div>
+        </div>
+        <div class="stat place-items-center">
+          <div class="stat-value text-primary">200+</div>
+          <div class="stat-desc">Fishing Locations</div>
+        </div>
+        <div class="stat place-items-center">
+          <div class="stat-value text-primary">98%</div>
+          <div class="stat-desc">Satisfaction Rate</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="py-20">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-4">About Angler's Haven</h2>
+        <p class="max-w-2xl mx-auto text-lg text-base-content/70">
+          For over 15 years, we've been crafting unforgettable fishing experiences for enthusiasts of all skill levels.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="card bg-base-100 shadow-xl hover:shadow-2xl transition-shadow">
+          <div class="card-body">
+            <h3 class="card-title text-2xl">
+              <div class="badge badge-primary badge-lg">Expert Guides</div>
+            </h3>
+            <p class="text-base-content/70">
+              Our team consists of certified professionals with decades of combined experience. They know the best spots, techniques, and seasonal patterns to ensure your success.
+            </p>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-xl hover:shadow-2xl transition-shadow">
+          <div class="card-body">
+            <h3 class="card-title text-2xl">
+              <div class="badge badge-secondary badge-lg">Premium Equipment</div>
+            </h3>
+            <p class="text-base-content/70">
+              We provide top-of-the-line fishing gear, including rods, reels, bait, and safety equipment. Everything you need is included in your adventure package.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-base-200">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-4">Our Fishing Services</h2>
+        <p class="max-w-2xl mx-auto text-lg text-base-content/70">
+          Choose from our range of carefully curated fishing experiences designed to match your skill level and adventure preferences.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Lake Fishing -->
+        <div class="card bg-base-100 shadow-xl hover:scale-105 transition-transform">
+          <div class="card-body">
+            <h3 class="card-title">
+              <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+                </svg>
+              </div>
+              Lake Fishing
+            </h3>
+            <p class="text-base-content/70">
+              Peaceful lake adventures perfect for beginners and families. Catch bass, trout, and panfish in pristine waters.
+            </p>
+            <div class="card-actions justify-end">
+              <button class="btn btn-primary btn-sm">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deep Sea Fishing -->
+        <div class="card bg-base-100 shadow-xl hover:scale-105 transition-transform">
+          <div class="card-body">
+            <h3 class="card-title">
+              <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              Deep Sea Fishing
+            </h3>
+            <p class="text-base-content/70">
+              Thrilling offshore expeditions targeting marlin, tuna, and swordfish. Experience the ultimate adrenaline rush.
+            </p>
+            <div class="card-actions justify-end">
+              <button class="btn btn-secondary btn-sm">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fly Fishing -->
+        <div class="card bg-base-100 shadow-xl hover:scale-105 transition-transform">
+          <div class="card-body">
+            <h3 class="card-title">
+              <div class="w-12 h-12 bg-accent rounded-lg flex items-center justify-center text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+              </div>
+              Fly Fishing
+            </h3>
+            <p class="text-base-content/70">
+              Master the art of fly fishing in crystal-clear streams. Perfect for intermediate anglers seeking refined techniques.
+            </p>
+            <div class="card-actions justify-end">
+              <button class="btn btn-accent btn-sm">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full Day Trips -->
+        <div class="card bg-base-100 shadow-xl hover:scale-105 transition-transform">
+          <div class="card-body">
+            <h3 class="card-title">
+              <div class="w-12 h-12 bg-info rounded-lg flex items-center justify-center text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              Full Day Trips
+            </h3>
+            <p class="text-base-content/70">
+              Comprehensive all-day adventures with multiple fishing spots, meals included, and expert guidance throughout.
+            </p>
+            <div class="card-actions justify-end">
+              <button class="btn btn-info btn-sm">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Group Adventures -->
+        <div class="card bg-base-100 shadow-xl hover:scale-105 transition-transform">
+          <div class="card-body">
+            <h3 class="card-title">
+              <div class="w-12 h-12 bg-success rounded-lg flex items-center justify-center text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              Group Adventures
+            </h3>
+            <p class="text-base-content/70">
+              Private charters for corporate events, family reunions, and friend groups. Custom packages available.
+            </p>
+            <div class="card-actions justify-end">
+              <button class="btn btn-success btn-sm">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tournament Prep -->
+        <div class="card bg-base-100 shadow-xl hover:scale-105 transition-transform">
+          <div class="card-body">
+            <h3 class="card-title">
+              <div class="w-12 h-12 bg-warning rounded-lg flex items-center justify-center text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+              </div>
+              Tournament Prep
+            </h3>
+            <p class="text-base-content/70">
+              Professional training and preparation for fishing competitions. Learn strategies from tournament veterans.
+            </p>
+            <div class="card-actions justify-end">
+              <button class="btn btn-warning btn-sm">Learn More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-20">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-4">Featured Catches</h2>
+        <p class="max-w-2xl mx-auto text-lg text-base-content/70">
+          A glimpse of the incredible catches our anglers have experienced.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Gallery Item 1 -->
+        <div class="card bg-base-100 shadow-xl hover:shadow-2xl transition-shadow cursor-pointer">
+          <figure class="h-48 bg-base-200 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-base-content/30" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Magnificent Marlin</h3>
+            <p class="text-base-content/70 text-sm">A 250lb blue marlin caught during our deep-sea expedition.</p>
+            <div class="card-actions justify-end mt-4">
+              <div class="badge badge-primary">Deep Sea</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 2 -->
+        <div class="card bg-base-100 shadow-xl hover:shadow-2xl transition-shadow cursor-pointer">
+          <figure class="h-48 bg-base-200 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-base-content/30" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Golden Trout</h3>
+            <p class="text-base-content/70 text-sm">A stunning 5lb golden trout caught in our mountain stream fly fishing adventure.</p>
+            <div class="card-actions justify-end mt-4">
+              <div class="badge badge-accent">Fly Fishing</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 3 -->
+        <div class="card bg-base-100 shadow-xl hover:shadow-2xl transition-shadow cursor-pointer">
+          <figure class="h-48 bg-base-200 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-base-content/30" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Largemouth Bass</h3>
+            <p class="text-base-content/70 text-sm">An impressive 8lb largemouth bass from our pristine lake fishing experience.</p>
+            <div class="card-actions justify-end mt-4">
+              <div class="badge badge-secondary">Lake Fishing</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-20 bg-base-200">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-4">What Our Anglers Say</h2>
+        <p class="max-w-2xl mx-auto text-lg text-base-content/70">
+          Don't just take our word for it. Here's what our satisfied customers have to say.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Testimonial 1 -->
+        <div class="card bg-base-100 shadow-xl">
+          <div class="card-body">
+            <div class="flex items-start gap-4">
+              <div class="avatar placeholder">
+                <div class="bg-primary text-white rounded-full w-12">
+                  <span class="text-xl font-bold">JM</span>
+                </div>
+              </div>
+              <div>
+                <h3 class="font-bold">James Mitchell</h3>
+                <p class="text-sm text-base-content/60">Deep Sea Fishing Adventure</p>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <p class="text-base-content/70 italic">
+              "An absolutely incredible experience! The guide knew exactly where to find the big ones. Caught my first marlin and it was unforgettable. Professional, safe, and thrilling from start to finish."
+            </p>
+            <div class="rating rating-sm mt-4">
+              <input type="radio" name="rating-1" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-1" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-1" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-1" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-1" class="mask mask-star bg-orange-400" checked />
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="card bg-base-100 shadow-xl">
+          <div class="card-body">
+            <div class="flex items-start gap-4">
+              <div class="avatar placeholder">
+                <div class="bg-secondary text-white rounded-full w-12">
+                  <span class="text-xl font-bold">SL</span>
+                </div>
+              </div>
+              <div>
+                <h3 class="font-bold">Sarah Lewis</h3>
+                <p class="text-sm text-base-content/60">Family Lake Fishing Trip</p>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <p class="text-base-content/70 italic">
+              "Perfect family outing! Our kids had a blast and learned so much. The guides were patient, knowledgeable, and made sure everyone had a great time. We'll definitely be back!"
+            </p>
+            <div class="rating rating-sm mt-4">
+              <input type="radio" name="rating-2" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-2" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-2" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-2" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-2" class="mask mask-star bg-orange-400" checked />
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="card bg-base-100 shadow-xl">
+          <div class="card-body">
+            <div class="flex items-start gap-4">
+              <div class="avatar placeholder">
+                <div class="bg-accent text-white rounded-full w-12">
+                  <span class="text-xl font-bold">RK</span>
+                </div>
+              </div>
+              <div>
+                <h3 class="font-bold">Robert Kim</h3>
+                <p class="text-sm text-base-content/60">Fly Fishing Masterclass</p>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <p class="text-base-content/70 italic">
+              "I've been fly fishing for 20 years, but I learned more in one day with these experts than I did in a decade of self-teaching. The stream was pristine, and the instruction was top-notch."
+            </p>
+            <div class="rating rating-sm mt-4">
+              <input type="radio" name="rating-3" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-3" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-3" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-3" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-3" class="mask mask-star bg-orange-400" checked />
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="card bg-base-100 shadow-xl">
+          <div class="card-body">
+            <div class="flex items-start gap-4">
+              <div class="avatar placeholder">
+                <div class="bg-info text-white rounded-full w-12">
+                  <span class="text-xl font-bold">MP</span>
+                </div>
+              </div>
+              <div>
+                <h3 class="font-bold">Maria Perez</h3>
+                <p class="text-sm text-base-content/60">Corporate Group Adventure</p>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <p class="text-base-content/70 italic">
+              "Our team building event was a massive success! The group charter was well-organized, fun, and brought everyone closer together. Best corporate activity we've ever done."
+            </p>
+            <div class="rating rating-sm mt-4">
+              <input type="radio" name="rating-4" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-4" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-4" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-4" class="mask mask-star bg-orange-400" checked />
+              <input type="radio" name="rating-4" class="mask mask-star bg-orange-400" checked />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-4">Book Your Adventure</h2>
+        <p class="max-w-2xl mx-auto text-lg text-base-content/70">
+          Ready to cast your line? Fill out the form below and we'll get back to you within 24 hours.
+        </p>
+      </div>
+      <div class="max-w-lg mx-auto">
+        <div class="card bg-base-100 shadow-2xl">
+          <div class="card-body">
+            <form>
+              <div class="form-control">
+                <label class="label">
+                  <span class="label-text">Full Name</span>
+                </label>
+                <input type="text" placeholder="John Doe" class="input input-bordered w-full" required />
+              </div>
+
+              <div class="form-control mt-4">
+                <label class="label">
+                  <span class="label-text">Email Address</span>
+                </label>
+                <input type="email" placeholder="john@example.com" class="input input-bordered w-full" required />
+              </div>
+
+              <div class="form-control mt-4">
+                <label class="label">
+                  <span class="label-text">Phone Number</span>
+                </label>
+                <input type="tel" placeholder="(555) 123-4567" class="input input-bordered w-full" />
+              </div>
+
+              <div class="form-control mt-4">
+                <label class="label">
+                  <span class="label-text">Interested Service</span>
+                </label>
+                <select class="select select-bordered w-full">
+                  <option disabled selected>Select a service</option>
+                  <option>Lake Fishing</option>
+                  <option>Deep Sea Fishing</option>
+                  <option>Fly Fishing</option>
+                  <option>Full Day Trip</option>
+                  <option>Group Adventure</option>
+                  <option>Tournament Preparation</option>
+                </select>
+              </div>
+
+              <div class="form-control mt-4">
+                <label class="label">
+                  <span class="label-text">Additional Details</span>
+                </label>
+                <textarea class="textarea textarea-bordered h-24" placeholder="Tell us about your fishing experience, preferred dates, or any special requests..."></textarea>
+              </div>
+
+              <div class="form-control mt-6">
+                <button class="btn btn-primary w-full">Submit Inquiry</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer p-10 bg-neutral text-neutral-content">
+    <aside>
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 fill-current">
+        <path d="M16 4L4 12V28H12V20H20V28H28V12L16 4Z" fill="currentColor"/>
+        <circle cx="16" cy="14" r="3" fill="white"/>
+      </svg>
+      <p class="font-bold text-lg">Angler's Haven</p>
+      <p>Creating unforgettable fishing adventures since 2009.<br/>Your trusted partner for world-class fishing experiences.</p>
+      <p class="text-sm mt-4">© 2025 Angler's Haven. All rights reserved.</p>
+    </aside>
+    <nav>
+      <h6 class="footer-title">Services</h6>
+      <a href="#services" class="link link-hover">Lake Fishing</a>
+      <a href="#services" class="link link-hover">Deep Sea Fishing</a>
+      <a href="#services" class="link link-hover">Fly Fishing</a>
+      <a href="#services" class="link link-hover">Group Adventures</a>
+    </nav>
+    <nav>
+      <h6 class="footer-title">Company</h6>
+      <a href="#about" class="link link-hover">About Us</a>
+      <a href="#testimonials" class="link link-hover">Testimonials</a>
+      <a href="#gallery" class="link link-hover">Gallery</a>
+      <a href="#contact" class="link link-hover">Contact</a>
+    </nav>
+    <nav>
+      <h6 class="footer-title">Contact</h6>
+      <a class="link link-hover">+1 (555) 123-4567</a>
+      <a class="link link-hover">info@anglershaven.com</a>
+      <p class="text-sm mt-4">
+        123 Fishing Way<br/>
+        Harbor Town, FL 33101
+      </p>
+    </nav>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "id": "PRD-20260113-154039-006",
+  "type": "New Project",
+  "title": "Smart Timer System",
+  "description": "Parse step descriptions for timing requirements, automatically set timers, and display them in UI. This PRD adds intelligent timer management that enhances the cooking experience by tracking cooking times automatically.",
+  "acceptanceCriteria": [
+    "Timers automatically set based on step descriptions",
+    "Timers visible on the right side of the screen while cooking",
+    "When starting a step, applicable timers are set and shown on the right side"
+  ],
+  "priority": 1,
+  "dependencies": ["PRD-20260113-154039-004"],
+  "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL, Styling: Tailwind CSS",
+  "constraints": null,
+  "notes": null,
+  "passes": false,
+  "interviewId": "INT-20260113-154039",
+  "createdAt": "2026-01-13T15:40:39Z",
+  "status": "TODO",
+  "parentId": null,
+  "isPartOfPlan": true,
+  "planTotalCount": 6
+}

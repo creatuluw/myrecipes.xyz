@@ -1,0 +1,15 @@
+{
+  "prdId": "PRD-20260113-154039-004",
+  "title": "Cooking Mode - Core UI",
+  "type": "New Project",
+  "priority": 1,
+  "interviewId": "INT-20260113-154039",
+  "createdAt": "2026-01-13T15:40:39Z",
+  "testing": {
+    "command": "npm test",
+    "frameworks": ["Playwright", "Vitest"]
+  },
+  "logging": {
+    "logFile": "/prd/logs/PRD-20260113-154039-004.md"
+  }
+}

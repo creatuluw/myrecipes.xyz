@@ -1,0 +1,142 @@
+[
+  {
+    "id": "PRD-20260113-154039-001",
+    "type": "New Project",
+    "title": "Foundation & Database Setup",
+    "description": "Set up the project infrastructure, SvelteKit frontend, Node.js/TypeScript backend, PostgreSQL database on Railway, and Tailwind CSS configuration. This is the foundational PRD that establishes the entire development environment and database architecture.",
+    "acceptanceCriteria": [
+      "Project initialized with SvelteKit + Node.js/TypeScript + Tailwind CSS",
+      "PostgreSQL database deployed on Railway with Railway CLI",
+      "Database schema designed for storing recipes (title, URL, ingredients, steps, metadata)",
+      "API endpoints structure defined for recipe CRUD operations"
+    ],
+    "priority": 1,
+    "dependencies": null,
+    "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL (deployed via Railway CLI), Styling: Tailwind CSS",
+    "constraints": null,
+    "notes": null,
+    "passes": false,
+    "interviewId": "INT-20260113-154039",
+    "createdAt": "2026-01-13T15:40:39Z",
+    "status": "TODO",
+    "parentId": null,
+    "isPartOfPlan": true,
+    "planTotalCount": 6
+  },
+  {
+    "id": "PRD-20260113-154039-002",
+    "type": "New Project",
+    "title": "Recipe Ingestion with DeepSeek AI",
+    "description": "Implement URL input field and use DeepSeek API to extract recipe data, validate it's a food recipe, and store it in the database. This PRD enables users to add recipes to the system by simply pasting URLs.",
+    "acceptanceCriteria": [
+      "User can paste a recipe URL into an input field",
+      "Recipe data is extracted from the URL and stored in database",
+      "App only accepts and stores recipe URLs for cooking food (validates content is food-related)"
+    ],
+    "priority": 1,
+    "dependencies": ["PRD-20260113-154039-001"],
+    "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL, Recipe Parsing & Extraction: DeepSeek API (https://api-docs.deepseek.com/), Styling: Tailwind CSS",
+    "constraints": null,
+    "notes": null,
+    "passes": false,
+    "interviewId": "INT-20260113-154039",
+    "createdAt": "2026-01-13T15:40:39Z",
+    "status": "TODO",
+    "parentId": null,
+    "isPartOfPlan": true,
+    "planTotalCount": 6
+  },
+  {
+    "id": "PRD-20260113-154039-003",
+    "type": "New Project",
+    "title": "Recipe Discovery & Viewing",
+    "description": "Implement search functionality and recipe detail view so users can find and read recipes. This PRD enables users to discover recipes in their collection and view complete recipe information.",
+    "acceptanceCriteria": [
+      "User can search for recipes",
+      "User can view a recipe with all important details"
+    ],
+    "priority": 1,
+    "dependencies": ["PRD-20260113-154039-002"],
+    "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL, Styling: Tailwind CSS",
+    "constraints": null,
+    "notes": null,
+    "passes": false,
+    "interviewId": "INT-20260113-154039",
+    "createdAt": "2026-01-13T15:40:39Z",
+    "status": "TODO",
+    "parentId": null,
+    "isPartOfPlan": true,
+    "planTotalCount": 6
+  },
+  {
+    "id": "PRD-20260113-154039-004",
+    "type": "New Project",
+    "title": "Cooking Mode - Core UI",
+    "description": "Build the primary cooking interface with step navigation, persistent ingredient list, and clean layout. This PRD creates the main cooking experience where users follow recipes step-by-step.",
+    "acceptanceCriteria": [
+      "Simple UI with step indicator showing what to do at each stage",
+      "Step-by-step cooking instructions view (very important)",
+      "Navigate between steps using arrow keys",
+      "Ingredients list shown on the left side",
+      "Ingredients list always visible during cooking"
+    ],
+    "priority": 1,
+    "dependencies": ["PRD-20260113-154039-003"],
+    "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL, Styling: Tailwind CSS",
+    "constraints": null,
+    "notes": null,
+    "passes": false,
+    "interviewId": "INT-20260113-154039",
+    "createdAt": "2026-01-13T15:40:39Z",
+    "status": "TODO",
+    "parentId": null,
+    "isPartOfPlan": true,
+    "planTotalCount": 6
+  },
+  {
+    "id": "PRD-20260113-154039-005",
+    "type": "New Project",
+    "title": "Dynamic Ingredient Management",
+    "description": "Calculate ingredient quantities based on servings and highlight relevant ingredients for each step. This PRD enhances the cooking experience by dynamically adjusting ingredients and showing which ones are needed for each step.",
+    "acceptanceCriteria": [
+      "Ingredient quantities calculated based on number of servings",
+      "Relevant ingredients highlighted for each cooking step",
+      "Ingredients needed for each step are highlighted with amounts based on number of servings"
+    ],
+    "priority": 1,
+    "dependencies": ["PRD-20260113-154039-004"],
+    "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL, Styling: Tailwind CSS",
+    "constraints": null,
+    "notes": null,
+    "passes": false,
+    "interviewId": "INT-20260113-154039",
+    "createdAt": "2026-01-13T15:40:39Z",
+    "status": "TODO",
+    "parentId": null,
+    "isPartOfPlan": true,
+    "planTotalCount": 6
+  },
+  {
+    "id": "PRD-20260113-154039-006",
+    "type": "New Project",
+    "title": "Smart Timer System",
+    "description": "Parse step descriptions for timing requirements, automatically set timers, and display them in the UI. This PRD adds intelligent timer management that enhances the cooking experience by tracking cooking times automatically.",
+    "acceptanceCriteria": [
+      "Timers automatically set based on step descriptions",
+      "Timers visible on the right side of the screen while cooking",
+      "When starting a step, applicable timers are set and shown on the right side"
+    ],
+    "priority": 1,
+    "dependencies": ["PRD-20260113-154039-004"],
+    "technologies": "Frontend: SvelteKit/Svelte, Backend: Node.js with TypeScript, Database: PostgreSQL, Styling: Tailwind CSS",
+    "constraints": null,
+    "notes": null,
+    "passes": false,
+    "interviewId": "INT-20260113-154039",
+    "createdAt": "2026-01-13T15:40:39Z",
+    "status": "TODO",
+    "parentId": null,
+    "isPartOfPlan": true,
+    "planTotalCount": 6
+  }
+]

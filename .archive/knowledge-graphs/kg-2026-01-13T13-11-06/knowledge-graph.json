@@ -1,0 +1,177 @@
+{
+  "metadata": {
+    "generatedAt": "2026-01-13T13-11-06",
+    "totalMemories": 18,
+    "sectors": {
+      "procedural": 9,
+      "semantic": 6,
+      "reflective": 2,
+      "emotional": 1
+    }
+  },
+  "nodes": [
+    {
+      "id": "12dc3557-422d-49c9-95af-c0d83510e328",
+      "content": "Fixed NoSuchKey error when opening files from file tab in work items. 3) Added refreshPresignedUrl() function to minioService.ts:571-592 to allow generating fresh presigned URLs when needed.",
+      "sector": "procedural",
+      "salience": 0.9999767143280245,
+      "tags": [],
+      "timestamp": 1768309593793,
+      "associations": []
+    },
+    {
+      "id": "fc01fb71-2d1c-48f8-abd9-5e4bfe09dd2a",
+      "content": "User asked how to work with openspec. Explained the 3-stage workflow: 1) Create proposals for new features/breaking changes, 2) Implement tasks sequentially, 3) Archive after deployment.",
+      "sector": "procedural",
+      "salience": 0.9999767143280245,
+      "tags": [],
+      "timestamp": 1768309593796,
+      "associations": []
+    },
+    {
+      "id": "9d33ded5-7e91-4354-bdee-90d4c43adbdf",
+      "content": "User asked for openspec overview (specs + tasks). Project has no specs or changes yet - openspec directories are empty (specs/, changes/, archive/).",
+      "sector": "procedural",
+      "salience": 0.9999767137317432,
+      "tags": [],
+      "timestamp": 1768309593794,
+      "associations": []
+    },
+    {
+      "id": "28373e89-276f-4572-a4b6-b34374c73a5f",
+      "content": "User asked how to work with openspec. Provided updated reference to 3-stage workflow: 1) Create proposals with delta specs, 2) Implement tasks sequentially, 3) Archive after deployment.",
+      "sector": "procedural",
+      "salience": 0.9999767131354621,
+      "tags": [],
+      "timestamp": 1768309593792,
+      "associations": []
+    },
+    {
+      "id": "b4b010a7-109c-4895-a1c7-5f5013df618c",
+      "content": "Successfully fixed knowledge_graph tool. Added missing Bun.write() calls to actually write JSON and Mermaid files to disk. Tool now correctly exports both files to timestamped folders.",
+      "sector": "semantic",
+      "salience": 0.8999870284903302,
+      "tags": [],
+      "timestamp": 1768309593791,
+      "associations": []
+    },
+    {
+      "id": "24d2aa70-1969-409f-a6f2-bafd7e0c46af",
+      "content": "Data persists across sessions, not project-specific.",
+      "sector": "semantic",
+      "salience": 0.8999870288699537,
+      "tags": [],
+      "timestamp": 1768309593792,
+      "associations": []
+    },
+    {
+      "id": "38d243a8-5a41-4cb7-9f29-efcc9b7a409f",
+      "content": "Fixed knowledge graph export tool to return proper string response instead of object. Tool located at .opencode/tool/knowledge-graph.ts.",
+      "sector": "reflective",
+      "salience": 0.9999970890884013,
+      "tags": [],
+      "timestamp": 1768309593793,
+      "associations": []
+    },
+    {
+      "id": "78d96e29-f25a-41b3-a6d3-1fd2475cc431",
+      "content": "Fixed the root cause of NoSuchKey error. Solution: Modified FileManagerTab.svelte to generate fresh presigned URLs on demand instead of using stored URLs.",
+      "sector": "procedural",
+      "salience": 0.9999767144132075,
+      "tags": [],
+      "timestamp": 1768309593791,
+      "associations": []
+    },
+    {
+      "id": "86c6d1ed-fbf5-4107-b35a-7bd3e6b09033",
+      "content": "User encountered NoSuchKey error when opening files from the file tab in work item page.",
+      "sector": "procedural",
+      "salience": 0.9999767148391226,
+      "tags": [],
+      "timestamp": 1768309593797,
+      "associations": []
+    },
+    {
+      "id": "a5fa9226-71cc-403e-a8be-4958cd8e8074",
+      "content": "Implemented file proxy pattern like MinIO console to ensure files can always be opened. Updated openFile() and openMarkdownFile() functions (lines 230, 266) to use proxy URLs.",
+      "sector": "procedural",
+      "salience": 0.9999767131354621,
+      "tags": [],
+      "timestamp": 1768309593794,
+      "associations": []
+    },
+    {
+      "id": "85aefd9e-8793-41cd-af3a-658f444fcca8",
+      "content": "Renamed \"Overzicht\" tab to \"Stappen\" in cases page (/cases/[id]/+page.svelte:540) and public page (/cases/[id]/public/[token]/+page.svelte:17).",
+      "sector": "semantic",
+      "salience": 0.9999854469183463,
+      "tags": [],
+      "timestamp": 1768309593793,
+      "associations": []
+    },
+    {
+      "id": "078a4b3c-9c63-424e-9046-3502dd2d04a2",
+      "content": "Added case filter to backlog page search drawer at /work/backlog?drawer=search.",
+      "sector": "procedural",
+      "salience": 0.9999767154354039,
+      "tags": [],
+      "timestamp": 1768309593794,
+      "associations": []
+    },
+    {
+      "id": "cdd9d832-e6f5-448b-937b-cc9c69491a8e",
+      "content": "User inquired about ability to search on cases at /work/backlog?drawer=search. The page already has a 'cases' search scope option (added previously) that searches case task names by case name.",
+      "sector": "semantic",
+      "salience": 0.9999854469183463,
+      "tags": [],
+      "timestamp": 1768309593794,
+      "associations": []
+    },
+    {
+      "id": "fcbbed5f-4352-4a61-9399-f5b6afa3b94d",
+      "content": "Fixed double URL encoding issue causing NoSuchKey errors. Problem: filenames with spaces like 'Schermafbeelding 202026-01-08 17:31:50.png' were being stored in MinIO with literal spaces.",
+      "sector": "emotional",
+      "salience": 0.9999417869251296,
+      "tags": [],
+      "timestamp": 1768309593794,
+      "associations": []
+    },
+    {
+      "id": "ed2cbd97-5cc0-47a2-82e6-99f75913d611",
+      "content": "User's MinIO configuration issue: PUBLIC_MINIO_ENDPOINT contained 'https://' prefix, causing double protocol in presigned URLs.",
+      "sector": "reflective",
+      "salience": 0.9999970890884013,
+      "tags": [],
+      "timestamp": 1768309593794,
+      "associations": []
+    },
+    {
+      "id": "0b21c597-4213-4b91-8e8a-eee1de438fb0",
+      "content": "Fixed double protocol issue in MinIO endpoint handling. Created normalizeEndpoint() function in minioService.ts that checks if endpoint already contains http:// or https:// protocol.",
+      "sector": "procedural",
+      "salience": 0.9999767136465603,
+      "tags": [],
+      "timestamp": 1768309593795,
+      "associations": []
+    },
+    {
+      "id": "6b33a079-f093-4925-9cdb-4b4f0e841309",
+      "content": "Changed tab ID from 'overview' to 'stappen' in cases pages. Now URL will use ?tab=stappen instead of ?tab=overview.",
+      "sector": "semantic",
+      "salience": 0.9999854469183463,
+      "tags": [],
+      "timestamp": 1768309593795,
+      "associations": []
+    },
+    {
+      "id": "588023b3-3c8a-494d-8343-ff95b73fcfa2",
+      "content": "Fixed knowledge graph export tool by returning string response instead of object. Tool renamed from knowledge-graph.ts to knowledge_graph.ts to match opencode naming convention.",
+      "sector": "semantic",
+      "salience": 0.899987028632689,
+      "tags": [],
+      "timestamp": 1768309593796,
+      "associations": []
+    }
+  ],
+  "edges": []
+}
